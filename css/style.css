@@ -53,20 +53,24 @@ table {
 /* start of custom CSS */
 
 /* mobile first */
-
+*{
+    box-sizing: border-box;
+}
 
 body{
     margin: 0 auto;
     line-height: 1.5;
     background-color:antiquewhite;
+    font-family: "Titillium Web"
 }
 
 h1{
-    font-size: 30pt;
+    font-size: 40pt;
+    ;
 }
 
 h2{
-    font-size: 24pt;
+    font-size: 20pt;
 }
 
 h3{
@@ -74,7 +78,10 @@ h3{
 }
 
 p{
-    font-size: 14pt;
+    font-size: 18pt;
+}
+img{
+    max-width: 100px;
 }
 
 header{
@@ -87,22 +94,86 @@ header{
 
 .form-container{
     padding: 20px;
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    width:100%;
 }
 
 .filter-container{
     padding: 20px;
-    display:grid;
+    display:flex;
+    gap: 20px;
+    align-items: center;
+}
+
+label{
+    font-size:24px;
+}
+
+input{
+    display:block;
+    padding: 10px;
+    width:100%;
+}
+
+button, select{
+    min-width:100px;
+    font-size:20px;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: white;
+    border-radius:25px;
+    border-color: rgba(0, 255, 0, 0.2);
+
+}
+
+button:hover{
+    color: blue;
 }
 
 .card{
+    max-width: 300px;
     padding: 10px;
-    display:grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr 1fr;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
     background-color: white;
-    border-radius: 4px;
+    border-radius: 25px;
+    gap: 10px;
+}
+
+.remove-button-container{
+    margin-top:-20px;
+    margin-bottom:-30px;
+    align-self:last baseline;
+}
+
+#remove-button{
+    color: red;
+    border:none;
+}
+
+#remove-button:hover{
+    color:blue;
+}
+
+.complete-task-button-container{
+    align-self:baseline;
+    margin-left: 0px;
+}
+
+#complete-task-button{
+    color:green;
+    border:none;
+}
+
+.card-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:10px;
+}
+
+.card-content p{
+    font-size: 18px;
+    margin-top: 10px;
 }
 
 .to-do{
@@ -113,6 +184,10 @@ header{
     padding:20px;
 }
 
+footer{
+    margin-top: 10px;
+    text-align:right;
+}
 
 /* desktop style starts here */
 @media (min-width:1000px){

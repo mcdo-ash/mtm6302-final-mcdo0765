@@ -5,58 +5,76 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>StudySmart</title>
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
         <div class="header-content">
             <h1>StudySmart</h1>
-            <p>Organize your tasks in one place.</p>
+            <h2>Organize your tasks in one place.</h2>
         </div>
         <hr>
     </header>
     <main>
         <div class="form-container">
             <form id="add-task" action="">
-                <label for="project-title">Task Title</label>
-                <input id="project-title" name="project-title" type="text">
-                <label for="course">Course</label>
-                <input id="course" name="course" type="text">
-                <label for="assessment-type">Assessment Type</label>
-                <input id="assessment-type" name="assessment-type" type="text">
+                <div class="title-container">
+                    <label for="project-title">Task Title</label>
+                    <input id="project-title" name="project-title" type="text" required>
+                </div>
+                <div class="course-container">
+                    <label for="course">Course</label>
+                    <input id="course" name="course" type="text" required>
+                </div>
+                <div class="assessment-container">
+                    <label for="assessment-type">Task Type</label>
+                    <input id="assessment-type" name="assessment-type" type="text" required>
+                </div>
                 <label for="due-date">Due Date</label>
-                <input id="due-date" name="due-date" type="date">
+                <input id="due-date" name="due-date" type="date" required>
                 <button type="submit">Add Task</button>
             </form>
-            <p id="status-message"></p>
+            <p id="status-message">status here</p>
         </div>
         <div class="filter-container">
-            <h2>Filter:</h2>
+            <h3>Filter:</h3>
             <select name="filter-course" id="filter-course">
-                <!-- insert using loop in js -->
+                <option value="mtm-6302">mtm-6302</option>
             </select>
             <select name="filter-date" id="filter-date">
-                <!-- insert using loop in js -->
+                <option value="due-date">Due</option>
             </select>
             <button id="clear-completed">Clear Completed</button>
             <button id="clear-all">Clear All</button>
         </div>
         <section class="card-containers">
-            <div class="to-do">
-                <h3>To-Do</h3>
+            <section class="to-do">
+                <h3>To-Do (0)</h3>
                 <div class="card">
-                    <p>Final Project</p>
-                    <p>MTM-6302</p>
-                    <p>Assignment</p>
-                    <p>12-17-2026</p>
+                    <div class="remove-button-container">
+                        <button id="remove-button">Remove</button>
+                    </div>
+                    <img src="./assets/test-icon.svg" alt="">
+                    <div class="card-content">
+                        <p>Final Project</p>
+                        <p>MTM-6302</p>
+                        <p>Assignment</p>
+                        <p>12-17-2026</p>
+                    <div class="complete-task-button-container">
+                        <button id="complete-task-button">Mark as complete</button>
+                   </div>
+                    </div>
                 </div>
-            </div>
-            <div class="completed">
-                <h3>Completed</h3>
-            </div>
+            </section>
+            <section class="completed">
+                <h3>Completed (0)</h3>
+            </section>
         </section>
     </main>
     <footer>
-
+        <p>StudySmart&copy; 2026</p>
     </footer>
 </body>
 </html>
