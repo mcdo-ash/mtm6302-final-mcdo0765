@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySmart</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>StudySmart</h1>
+            <p>Organize your tasks in one place.</p>
+        </div>
+        <hr>
+    </header>
+    <main>
+        <div class="form-container">
+            <form id="add-task" action="">
+                <label for="project-title">Task Title</label>
+                <input id="project-title" name="project-title" type="text">
+                <label for="course">Course</label>
+                <input id="course" name="course" type="text">
+                <label for="assessment-type">Assessment Type</label>
+                <input id="assessment-type" name="assessment-type" type="text">
+                <label for="due-date">Due Date</label>
+                <input id="due-date" name="due-date" type="date">
+                <button type="submit">Add Task</button>
+            </form>
+            <p id="status-message"></p>
+        </div>
+        <div class="filter-container">
+            <h2>Filter:</h2>
+            <select name="filter-course" id="filter-course">
+                <!-- insert using loop in js -->
+            </select>
+            <select name="filter-date" id="filter-date">
+                <!-- insert using loop in js -->
+            </select>
+            <button id="clear-completed">Clear Completed</button>
+            <button id="clear-all">Clear All</button>
+        </div>
+        <section class="card-containers">
+            <div class="to-do">
+                <h3>To-Do</h3>
+                <div class="card">
+                    <p>Final Project</p>
+                    <p>MTM-6302</p>
+                    <p>Assignment</p>
+                    <p>12-17-2026</p>
+                </div>
+            </div>
+            <div class="completed">
+                <h3>Completed</h3>
+            </div>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
