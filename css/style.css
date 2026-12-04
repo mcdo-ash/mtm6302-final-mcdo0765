@@ -156,13 +156,18 @@ button:hover{
 }
 
 .complete-task-button-container{
-    align-self:baseline;
     margin-left: 0px;
+    background-color:none;
+    margin-top:-20px;
 }
 
 #complete-task-button{
     color:green;
     border:none;
+}
+
+#complete-task-button:hover{
+    color:blue;
 }
 
 .card-content{
@@ -189,7 +194,22 @@ footer{
     text-align:right;
 }
 
-/* desktop style starts here */
+/* tablet styles */
 @media (min-width:1000px){
+    form{
+        display:flex;
+        gap: 20px;
+    }
 
+}
+
+/* desktop style starts here */
+@media (min-width:1250px){
+    p{
+        font-size: 22pt;
+    }
+
+    img{
+        max-width:150px;
+    }
 }
