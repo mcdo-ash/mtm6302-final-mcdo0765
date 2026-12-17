@@ -21,20 +21,20 @@
         <div class="form-container">
             <form id="add-task" action="">
                 <div class="title-container">
-                    <label for="project-title">Task Title</label>
-                    <input id="project-title" name="project-title" type="text" required>
+                    <label for="title">Task Title</label>
+                    <input id="title" name="title" type="text" required>
                 </div>
                 <div class="course-container">
                     <label for="course">Course</label>
                     <input id="course" name="course" type="text" required>
                 </div>
                 <div class="task-type-container">
-                    <label for="task-type">Task Type</label>
-                    <input id="task-type" name="task-type" type="text" required>
+                    <label for="type">Task Type</label>
+                    <input id="type" name="type" type="text" required>
                 </div>
                 <div class="due-date-container">
-                    <label for="due-date">Due Date</label>
-                    <input id="due-date" name="due-date" type="date" required>
+                    <label for="due">Due Date</label>
+                    <input id="due" name="due" type="date" required>
                 </div>
                 <button type="submit">Add Task</button>
             </form>
@@ -51,28 +51,17 @@
             <button id="clear-completed">Clear Completed</button>
             <button id="clear-all">Clear All</button>
         </div>
-        <section class="card-containers">
-            <section class="to-do">
+        <section class="to-do">
                 <h3>To-Do (0)</h3>
-                <div class="card">
-                    <div class="remove-button-container">
-                        <button id="remove-button">Remove</button>
-                    </div>
-                    <img src="./assets/test-icon.svg" alt="">
-                    <div class="card-content">
-                        <p>Final Project</p>
-                        <p>MTM-6302</p>
-                        <p>Assignment</p>
-                        <p>12-17-2026</p>
-                        <div class="complete-task-button-container">
-                            <button id="complete-task-button">Mark as complete</button>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="completed">
+            <div class="card-containers-to-do">
+
+            </div>
+        </section>
+        <section class="completed">
                 <h3>Completed (0)</h3>
-            </section>
+            <div class="card-containers-completed">
+
+            </div>
         </section>
     </main>
     <footer>

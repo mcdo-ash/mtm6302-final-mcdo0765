@@ -1,14 +1,82 @@
-// create empty array for to do tasks
+// create empty array for tasks
+// create empty array for completed tasks
+// create empty array for courses and due dates for selection dropdown
+
+let $tasks = []
+let $completedTasks = []
+let $courses = []
+let $dueDates = []
+
+const $form = document.getElementById('add-task')
 
 // task objects will be as follows: [{taskTitle: value, dueDate: value, taskType: value, taskID: value(this value will be a randomly generated number)}]
 
-// create empty array for completed tasks
-// create empty array for courses and due dates for selection dropdown
-// create formSubmit function that collects the information from the form, stops the form from refreshing the page and adds the information to the to do array. Then calls displayTasks to update the page.s
-// create storagekey
+// create formSubmit function that collects the information from the form, stops the form from refreshing the page and adds the information to the tasks array. Then calls displayTasks to update the pages
+
+$form.addEventListener('submit', formSubmit)
+
+    const $formData = new FormData($form)
+    const $projectTitle = $formData.get('title')
+    const $course = $formData.get('course')
+    const $type = $formData.get('type')
+    const $dueDate = $formData.get('type')
+    // for(let $formData of $forms)
+    //     $formData
+    console.log($formData)
+
+function formSubmit($event){
+    $event.preventDefault();
+
+
+}
+
+// function updatePage(){
+//     for($task of $tasks){
+
+//     }
+// }
+
+
+
+        // <div class="card">
+        //             <div class="remove-button-container">
+        //                 <button id="remove-button">Remove</button>
+        //             </div>
+        //             <img src="./assets/test-icon.svg" alt="">
+        //             <div class="card-content">
+        //                 <p>Final Project</p>
+        //                 <p>MTM-6302</p>
+        //                 <p>Assignment</p>
+        //                 <p>12-17-2026</p>
+        //                 <div class="complete-task-button-container">
+        //                     <button id="complete-task-button">Mark as complete</button>
+        //                 </div>
+        //             </div>
+        //         </div>
+
+
 // create displayTasks function that will get the tasks from saved tasks then calls updatePage
+
+// function displayTasks(){
+
+// }
+
+
+// create storagekey
+
+const $storageKey = "studySmart-user-choices"
 // create saveTasks function to save the information from the form to local storage
+
+// function saveTasks{
+
+// }
+
 // create updatePage function that will be called by displayTasks to update the page to display the tasks from information inputted from users
+
+// function updatePage(){
+
+// }
+
 // updatePage will loop over the saved information from the arrays that will hold information and create a card if it has data, if not it will display a message, if for the selections it will input that data if the arrays include any tasks.
 // create click event for toggling tasks to be marked as completed, this will call function toggleTask which gets the taskID and adds that task to the completed task array
 // create removeTask that will get the taskID from the button and remove that object from the array then call saveTask function to save this choice and displayTasks function to display the updated page.
