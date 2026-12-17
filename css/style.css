@@ -130,7 +130,7 @@ button:hover{
 }
 
 .card{
-    max-width: 300px;
+    max-width: 500px;
     padding: 10px;
     display:flex;
     flex-direction:column;
@@ -181,12 +181,20 @@ button:hover{
     margin-top: 10px;
 }
 
-.to-do{
-    padding: 20px;
+#to-do{
+    padding: 100px;
 }
 
-.completed{
-    padding:20px;
+
+.card-containers{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    }
+
+#completed{
+    padding:100px;
 }
 
 footer{
@@ -194,12 +202,21 @@ footer{
     text-align:right;
 }
 
+
+
 /* tablet styles */
 @media (min-width:1000px){
     form{
         display:flex;
         gap: 20px;
     }
+
+    .card-containers{
+    display: flex;
+    flex-direction: row;
+    overflow:auto;
+    }
+
 
 }
 
@@ -211,5 +228,10 @@ footer{
 
     img{
         max-width:150px;
+    }
+
+    .card-containers{
+    overflow:none;
+    flex-wrap:wrap;
     }
 }

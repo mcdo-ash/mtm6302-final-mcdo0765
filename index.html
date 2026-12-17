@@ -36,9 +36,9 @@
                     <label for="due">Due Date</label>
                     <input id="due" name="due" type="date" required>
                 </div>
-                <button type="submit">Add Task</button>
+                <button id="add-task-button" type="submit">Add Task</button>
             </form>
-            <p id="status-message">status here</p>
+            <p id="status-message">Add an Assignment to start tracking!</p>
         </div>
         <div class="filter-container">
             <h3>Filter:</h3>
@@ -51,15 +51,15 @@
             <button id="clear-completed">Clear Completed</button>
             <button id="clear-all">Clear All</button>
         </div>
-        <section class="to-do">
+        <section id="to-do">
                 <h3>To-Do (0)</h3>
-            <div class="card-containers-to-do">
+            <div class="card-containers to-do">
 
             </div>
         </section>
-        <section class="completed">
+        <section id="completed">
                 <h3>Completed (0)</h3>
-            <div class="card-containers-completed">
+            <div class="card-containers completed">
 
             </div>
         </section>
