@@ -27,7 +27,7 @@ $form.addEventListener('submit', formSubmit)
 
 function formSubmit($event){
     $event.preventDefault();
-    $statusMessage.textContent = 'Task Added Successfully.'
+    $statusMessage.textContent = 'Task Added Successfully'
     $tasks.push($formData)
     console.log($formData)
     console.log($tasks)
@@ -52,9 +52,30 @@ function formSubmit($event){
 const $storageKey = "studySmart-user-choices"
 // create saveTasks function to save the information from the form to local storage
 
-// function saveTasks{
+function saveTasks(){
+    const $userContent = {tasks: $tasks}
+    try{
+        localStorage.setItem($storageKey, JSON.stringify($userContent))
+        $statusMessage.textContent += " and saved to local storage."
+    }catch(error){
+        console.error(error)
+        $statusMessage.textContent += " but unable to save to local storage."
+    }
+}
 
-// }    
+function loadTasks(){
+    try{
+        const $savedUserContent = localStorage.getItem($storageKey)
+        if ($savedUserContent === null){
+            return
+        }
+        const $userContent = JSON.parse($savedUserContent)
+        $tasks = $userContent.tasks
+        updatePage()
+    }catch(error){
+        console.error(error)
+    }
+}
 
 // create updatePage function that will be called by displayTasks to update the page to display the tasks from information inputted from users
 
